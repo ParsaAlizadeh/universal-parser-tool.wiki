@@ -1,8 +1,8 @@
 ## URL Structure
-`https://quera.ir/problemset/<PROBLEM TYPE>/<PROBLEM CODE>/<PROBLEM NAME>`
+`https://quera.ir/problemset/<TYPE>/<CODE>/<NAME>`
 
 ## upt Script
-`upt quera <PROBLEM TYPE> <PROBLEM CODE>`
+`upt quera <TYPE> <CODE>`
 
 ## Problem types
 
