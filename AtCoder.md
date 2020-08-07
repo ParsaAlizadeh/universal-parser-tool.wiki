@@ -13,10 +13,10 @@ If you want to save tests inplace (`./`), add `-i` or `--inplace` argument at th
 
 First, initialize your login information with this command.
 
-`upt atcoder init`
+`upt atcoder --init`
 
-**NOTE**: After giving info, your login data will be saved in `~/.upt.ini` in a plain text.
+**NOTE**: After giving info, your login data will be saved in `~/.uptrc` in a plain text.
 
 To login before parsing a problem, use this template.
 
-`upt atcoder <CONTEST> <INDEX> -l`
+`upt atcoder -l ...`
