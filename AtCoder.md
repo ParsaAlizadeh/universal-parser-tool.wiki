@@ -7,7 +7,7 @@
 ## Path
 AtCoder parser will save tests to `<ROOT>/<CONTEST>/<INDEX>` by default. (`<ROOT>` was defined in the [readme](https://github.com/ParsaAlizadeh/universal-parser-tool/blob/master/README.md))
 
-If you want to save tests inplace (`./`), add `-h` argument at the end of script. 
+If you want to save tests inplace (`./`), add `-i` or `--inplace` argument at the end of the script. 
 
 ## Login
 
@@ -17,6 +17,6 @@ First, initialize your login information with this command.
 
 **NOTE**: After giving info, your login data will be saved in `~/.upt.ini` in a plain text.
 
-To login before parse a problem, use this template.
+To login before parsing a problem, use this template.
 
 `upt atcoder <CONTEST> <INDEX> -l`
