@@ -1,30 +1,20 @@
-## URL Structure
-`https://quera.ir/problemset/<TYPE>/<CODE>/<NAME>`
+### URL Structure
+`https://quera.ir/problemset/{type}/{code}/{name}`
 
-## upt Script
-`upt quera <TYPE> <CODE>`
+### upt Script
+`upt quera {type} {code}`
 
-## Problem types
-
+### Problem types
+These are shortcuts for using `upt` command.
 - `con`: contest
 - `oly`: olympiad
 - `uni`: university
 
 
-## Login
+### Default Path
+`/quera/{type}/{code}`
+ 
+where `/` refers to `{root}` initialized using `upt init`.
 
-First, initialize your login information with this command.
-
-`upt quera --init`
-
-**NOTE**: After giving info, your login data will be saved in `~/.uptrc` in a plain text.
-
-To login before parsing a problem, use this template.
-
-`upt quera -l ...`
-
-## Custom URL
-
-Specify problem url with `-u` or `--url`.
-
-`upt quera -u URL ...`
+---
+**This parser support login feature**

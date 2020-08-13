@@ -1,12 +1,12 @@
-## URL Structure
-`https://codeforces.com/contest/<CONTEST>/problem/<INDEX>`
+### URL Structure
+`https://codeforces.com/contest/{contest}/problem/{index}`
 
-## upt Script
-`upt cf <CONTEST><INDEX>`
+### upt Script
+`upt cf {contest}{index}`
 
 for example: `upt cf 1380E`
 
-## Path
-Codeforces parser will save tests to `<ROOT>/<CONTEST>/<INDEX>` by default. (`<ROOT>` was defined in the [readme](https://github.com/ParsaAlizadeh/universal-parser-tool/blob/master/README.md))
-
-If you want to save tests inplace (`./`), add `-i` or `--inplace` argument at the end of the script. 
+### Default Path
+`/contest/{contest}/{index}`
+ 
+where `/` refers to `{root}` initialized using `upt init`.
