@@ -1,12 +1,12 @@
-### URL Structure
-`https://codeforces.com/contest/{contest}/problem/{index}`
+## URL Structure
+Problemset: `https://codeforces.com/contest/{contest}/problem/{index}`
 
-### upt Script
+Gym: `https://codeforces.com/gym/{contest}/problem/{index}`
+
+## upt Script
 `upt cf {contest}{index}`
 
-for example: `upt cf 1380E`
+## Default Path
+Problemset: `contest/{contest}/{index}`
 
-### Default Path
-`/contest/{contest}/{index}`
- 
-where `/` refers to `{root}` initialized using `upt init`.
+Gym: `gym/{contest}/{index}`

@@ -1,20 +1,19 @@
-### URL Structure
+## URL Structure
 `https://quera.ir/problemset/{type}/{code}/{name}`
 
-### upt Script
+## upt Script
 `upt quera {type} {code}`
 
-### Problem types
-These are shortcuts for using `upt` command.
+## Problem types
+These are shortcuts for using `upt quera` command.
 - `con`: contest
 - `oly`: olympiad
 - `uni`: university
 
 
-### Default Path
-`/quera/{type}/{code}`
- 
-where `/` refers to `{root}` initialized using `upt init`.
+## Default Path
+`quera/{type}/{code}`
 
 ---
-**This parser support login feature**
+**NOTE**: Use this parser with caution. It can easily broken because quera doesn't have any standards
+for problem statement.
