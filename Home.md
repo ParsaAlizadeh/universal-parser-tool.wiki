@@ -19,6 +19,7 @@ Also, you may use a subdirectory for test files such as `tests/{i}.in`.
 ## General Options
 - `-i, --inplace` : Test files created in the working directory, and not at the root path.
 
-- `-u {url}, --url {url}` : Samples fetched from `{url}`. You are free to set any URL. If you use this option, tests will be created in the current working directory.
-
 - `-l, --login` : The driver will log in to the site. No plain password saved, just saving the cookie.
+
+- URL as task : You can pass URLs instead of task names. Tests will be fetched from given URL.
+Also `--inplace` considered by default in this mode.

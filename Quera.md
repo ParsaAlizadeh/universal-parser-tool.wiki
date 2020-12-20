@@ -15,5 +15,5 @@ These are shortcuts for using `upt quera` command.
 `quera/{type}/{code}`
 
 ---
-**NOTE**: Use this parser with caution. It can easily broken because quera doesn't have any standards
+**NOTE:** Use this parser with caution. It can easily broken because quera doesn't have any standards
 for problem statement.
